@@ -1,5 +1,12 @@
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
 test_files/
 relatorio.json
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
